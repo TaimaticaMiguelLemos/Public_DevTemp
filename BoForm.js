@@ -1,3 +1,3 @@
 function Miguel() {
-    console.log("m22mmmm")
+    console.log("teste 2")
 }
